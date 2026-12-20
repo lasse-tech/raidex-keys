@@ -12,7 +12,7 @@
     <ApplicationIcon>Assets\raidex-keys.ico</ApplicationIcon>
     <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
     <!-- The about dialog reads it from the assembly. -->
-    <Version>0.18.0</Version>
+    <Version>0.18.1</Version>
     <Product>Raidex Keys</Product>
     <Copyright>© 2026 lasse tech, Lars Gossard</Copyright>
     <!-- German is the neutral language; English ships as a satellite assembly. -->

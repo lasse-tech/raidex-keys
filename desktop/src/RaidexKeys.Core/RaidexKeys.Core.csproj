@@ -13,7 +13,7 @@
     <EmbeddedResource Include="Data\dungeons.json" LogicalName="RaidexKeys.dungeons.json" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="System.Formats.Cbor" Version="10.0.12" />
+    <PackageReference Include="System.Formats.Cbor" Version="10.0.16" />
     <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.12" />
   </ItemGroup>
 </Project>

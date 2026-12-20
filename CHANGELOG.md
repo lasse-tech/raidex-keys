@@ -3,6 +3,19 @@
 What changed in each release of Raidex Keys, app and addon. The files are on
 [GitHub releases](https://github.com/lasse-tech/raidex-keys/releases).
 
+## 0.18.1 – 2026-12-20
+
+**App**
+
+- **Security:** `System.Formats.Cbor`, which reads Mythic Dungeon Tools routes, is at
+  10.0.16 (two published vulnerabilities).
+
+**Addon**
+
+- Interface **120107** (12.1.7).
+- Every new addon version also goes to **CurseForge** and **Wago**, as a release under
+  the addon's own version (an app release with an unchanged addon sends nothing).
+
 ## 0.18.0 – 2026-11-06
 
 **App**
